@@ -8,7 +8,7 @@ spec:
   source:
     repoURL: https://charts.zigbee2mqtt.io
     chart: zigbee2mqtt
-    targetRevision: 2.14.3
+    targetRevision: 2.14.4
     helm:
       releaseName: zigbee2mqtt
       values: |
